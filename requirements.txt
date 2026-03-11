@@ -197,7 +197,7 @@ tzdata==2025.2
 unsloth==2025.8.9
 unsloth_zoo==2025.8.8
 uri-template==1.3.0
-urllib3==2.5.0
+urllib3==2.6.3
 wandb==0.21.3
 wasabi==1.1.3
 wcwidth==0.2.14
