@@ -43,7 +43,7 @@ fqdn==1.5.1
 frozenlist==1.7.0
 fsspec==2025.3.0
 gitdb==4.0.12
-GitPython==3.1.45
+GitPython==3.1.49
 h11==0.16.0
 hf-xet==1.1.9
 hf_transfer==0.1.9
